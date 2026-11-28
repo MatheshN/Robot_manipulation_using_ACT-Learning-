@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: ur5-act-policy
+Version: 0.0.0
+Summary: From-scratch ACT pipeline for UR5 in Gazebo Harmonic
+Maintainer: mathesh
+Maintainer-email: matheshmsd21@gmail.com
+License: MIT

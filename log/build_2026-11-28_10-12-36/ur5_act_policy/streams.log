@@ -1,0 +1,15 @@
+[2.405s] Invoking command in '/home/mathesh/act_ws/build/ur5_act_policy': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mathesh/act_ws/build/ur5_act_policy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mathesh/act_ws/install/ur5_act_policy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mathesh/act_ws/build/ur5_act_policy/build --no-deps symlink_data
+[3.130s] running develop
+[3.645s] running egg_info
+[3.691s] writing ur5_act_policy.egg-info/PKG-INFO
+[3.691s] writing dependency_links to ur5_act_policy.egg-info/dependency_links.txt
+[3.691s] writing requirements to ur5_act_policy.egg-info/requires.txt
+[3.692s] writing top-level names to ur5_act_policy.egg-info/top_level.txt
+[3.789s] reading manifest file 'ur5_act_policy.egg-info/SOURCES.txt'
+[3.790s] writing manifest file 'ur5_act_policy.egg-info/SOURCES.txt'
+[3.841s] running build_ext
+[3.842s] Creating /home/mathesh/act_ws/install/ur5_act_policy/lib/python3.12/site-packages/ur5-act-policy.egg-link (link to .)
+[3.843s] 
+[3.843s] Installed /home/mathesh/act_ws/build/ur5_act_policy
+[3.843s] running symlink_data
+[3.887s] Invoked command in '/home/mathesh/act_ws/build/ur5_act_policy' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mathesh/act_ws/build/ur5_act_policy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mathesh/act_ws/install/ur5_act_policy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mathesh/act_ws/build/ur5_act_policy/build --no-deps symlink_data

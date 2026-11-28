@@ -1,0 +1,40 @@
+[2.353s] Invoking command in '/home/mathesh/act_ws/build/ur5_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mathesh/act_ws/build/ur5_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mathesh/act_ws/install/ur5_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mathesh/act_ws/build/ur5_controller/build --no-deps symlink_data
+[3.147s] running develop
+[3.672s] running egg_info
+[3.672s] creating ur5_controller.egg-info
+[3.722s] writing ur5_controller.egg-info/PKG-INFO
+[3.722s] writing dependency_links to ur5_controller.egg-info/dependency_links.txt
+[3.723s] writing entry points to ur5_controller.egg-info/entry_points.txt
+[3.723s] writing requirements to ur5_controller.egg-info/requires.txt
+[3.723s] writing top-level names to ur5_controller.egg-info/top_level.txt
+[3.723s] writing manifest file 'ur5_controller.egg-info/SOURCES.txt'
+[3.815s] reading manifest file 'ur5_controller.egg-info/SOURCES.txt'
+[3.816s] writing manifest file 'ur5_controller.egg-info/SOURCES.txt'
+[3.869s] running build_ext
+[3.869s] Creating /home/mathesh/act_ws/install/ur5_controller/lib/python3.12/site-packages/ur5-controller.egg-link (link to .)
+[3.870s] Installing box_pose_bridge script to /home/mathesh/act_ws/install/ur5_controller/lib/ur5_controller
+[3.870s] Installing detect_box script to /home/mathesh/act_ws/install/ur5_controller/lib/ur5_controller
+[3.871s] Installing detect_objects script to /home/mathesh/act_ws/install/ur5_controller/lib/ur5_controller
+[3.871s] Installing move_to_pose script to /home/mathesh/act_ws/install/ur5_controller/lib/ur5_controller
+[3.871s] Installing pick_and_place script to /home/mathesh/act_ws/install/ur5_controller/lib/ur5_controller
+[3.871s] Installing pixel_to_world script to /home/mathesh/act_ws/install/ur5_controller/lib/ur5_controller
+[3.872s] 
+[3.872s] Installed /home/mathesh/act_ws/build/ur5_controller
+[3.872s] running symlink_data
+[3.872s] creating /home/mathesh/act_ws/install/ur5_controller/share/ament_index
+[3.873s] creating /home/mathesh/act_ws/install/ur5_controller/share/ament_index/resource_index
+[3.873s] creating /home/mathesh/act_ws/install/ur5_controller/share/ament_index/resource_index/packages
+[3.873s] symbolically linking /home/mathesh/act_ws/build/ur5_controller/resource/ur5_controller -> /home/mathesh/act_ws/install/ur5_controller/share/ament_index/resource_index/packages
+[3.873s] symbolically linking /home/mathesh/act_ws/build/ur5_controller/package.xml -> /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller
+[3.873s] creating /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/launch
+[3.873s] symbolically linking /home/mathesh/act_ws/build/ur5_controller/launch/pick_and_place.launch.py -> /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/launch
+[3.873s] symbolically linking /home/mathesh/act_ws/build/ur5_controller/launch/move_to_pose.launch.py -> /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/launch
+[3.874s] creating /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/worlds
+[3.874s] symbolically linking /home/mathesh/act_ws/build/ur5_controller/worlds/pick_world.sdf -> /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/worlds
+[3.874s] creating /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/urdf
+[3.874s] symbolically linking /home/mathesh/act_ws/build/ur5_controller/urdf/ur5_with_gripper.urdf.xacro -> /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/urdf
+[3.874s] creating /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/config
+[3.874s] symbolically linking /home/mathesh/act_ws/build/ur5_controller/config/ur5_gripper_controllers.yaml -> /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/config
+[3.875s] creating /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/srdf
+[3.875s] symbolically linking /home/mathesh/act_ws/build/ur5_controller/srdf/ur5_with_gripper.srdf.xacro -> /home/mathesh/act_ws/install/ur5_controller/share/ur5_controller/srdf
+[3.945s] Invoked command in '/home/mathesh/act_ws/build/ur5_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mathesh/act_ws/build/ur5_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mathesh/act_ws/install/ur5_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mathesh/act_ws/build/ur5_controller/build --no-deps symlink_data

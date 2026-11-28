@@ -1,0 +1,13 @@
+running develop
+running egg_info
+writing ur5_act_policy.egg-info/PKG-INFO
+writing dependency_links to ur5_act_policy.egg-info/dependency_links.txt
+writing requirements to ur5_act_policy.egg-info/requires.txt
+writing top-level names to ur5_act_policy.egg-info/top_level.txt
+reading manifest file 'ur5_act_policy.egg-info/SOURCES.txt'
+writing manifest file 'ur5_act_policy.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/mathesh/act_ws/install/ur5_act_policy/lib/python3.12/site-packages/ur5-act-policy.egg-link (link to .)
+
+Installed /home/mathesh/act_ws/build/ur5_act_policy
+running symlink_data

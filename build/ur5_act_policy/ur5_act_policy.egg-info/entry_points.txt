@@ -1,0 +1,2 @@
+[console_scripts]
+teleop_and_record = ur5_act_policy.teleop_and_record:main
